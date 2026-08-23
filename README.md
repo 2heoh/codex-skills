@@ -21,6 +21,7 @@ skills/
 ## Available skills
 
 - [`calculate-veles-intraday-settings`](skills/calculate-veles-intraday-settings) — calculate or review intraday Veles bot settings, grids, filters, take profits, stop losses, and backtest iterations.
+- [`search-coin-in-play`](skills/search-coin-in-play) — scan Binance USDT perpetual futures for active 1–3 day moves and separately rank their suitability for long setups.
 
 ## Add a skill
 
@@ -40,6 +41,13 @@ Run a skill’s own tests from the working directory expected by that skill. For
 ```bash
 cd skills/calculate-veles-intraday-settings/scripts
 python3 -m unittest discover -s tests -p 'test_*.py'
+```
+
+For the coin-in-play scanner:
+
+```bash
+cd skills/search-coin-in-play
+PYTHONPATH=scripts python3 -m unittest discover -s tests -p 'test_*.py'
 ```
 
 ## Install locally
