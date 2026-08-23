@@ -34,7 +34,7 @@ Every child of `skills/` is a self-contained skill. Its directory name must equa
 
 ## First skill import
 
-Copy the current personal `calculate-veles-intraday-settings` directory without `__pycache__`, `.pyc`, test caches, or other generated files. Preserve its source, tests, fixtures, references, and `agents/openai.yaml`.
+Copy the current personal `~/.codex/skills/calculate-veles-intraday-settings` directory without `__pycache__`, `.pyc`, test caches, or other generated files. Preserve its source, tests, fixtures, references, and `agents/openai.yaml`.
 
 Replace the symbol-specific `POLUSDT` default prompt in `agents/openai.yaml` with a generic prompt that asks for the symbol supplied by the user. Keep `POLUSDT` inside the deterministic tests and fixture because it is test data, not configuration or personal information.
 
