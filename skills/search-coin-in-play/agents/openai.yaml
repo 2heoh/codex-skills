@@ -1,0 +1,4 @@
+interface:
+  display_name: "Search Coin in Play"
+  short_description: "Ищет монеты в игре на Binance Futures"
+  default_prompt: "Используй $search-coin-in-play, чтобы найти монеты в игре по Binance Futures API и проверить их новостные катализаторы."
